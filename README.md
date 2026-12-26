@@ -2,14 +2,14 @@
 
 **See it here: [greightneight.github.io/ai-field-test](https://greightneight.github.io/ai-field-test/)**
 
-![A dollar buys 207 good answers. Or five.](share.png)
+![How many good answers does $1 buy from each AI?](share.png)
 
 Nine AI models got the same five everyday jobs, three times each. The page shows which ones were good enough, what each usable answer cost, and every answer behind the scores.
 
 ## What you can do
 
-- Filter by job, how many answers must be usable, which mistakes you can live with, and what matters most.
-- See the same results as dots, lights or a 3D skyline.
+- Compare the models on cost, reliability and how much they make you read.
+- Filter by job, how many answers must be usable, and which mistakes you can live with.
 - Tap any model to read its real answers and why each one passed or failed.
 
 ## Good to know
