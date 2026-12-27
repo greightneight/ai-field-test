@@ -9,6 +9,7 @@
 ## What you can do
 
 - Compare the models on cost, reliability and how much they make you read.
+- Watch them race to see how long each one takes to answer.
 - Filter by job, how many answers must be usable, and which mistakes you can live with.
 - Show one company or several, and see whether each new version beat the last.
 - Tap any model to read its real answers and why each one passed or failed.
@@ -16,6 +17,7 @@
 ## Good to know
 
 - It's a small test: 330 answers, run on December 26, 2026, at that day's prices. Treat small gaps as ties.
+- Speed is the average time to a full answer. Six models were timed separately on December 27, with one extra answer per job. One of them, GPT-6 Astra, is missing a time for one job.
 - It tested the models directly, not apps like ChatGPT or Gemini.
 - Every person, place and product in the jobs is made up.
 - AI did the grading. The two graders, Qwen and Kimi, are also in the test, but neither graded its own answers. The page explains the rules and what it can't tell you.
